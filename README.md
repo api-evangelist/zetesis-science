@@ -1,4 +1,4 @@
-# zetesis-science
+# Zetesis
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-zetesis-science is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://zetesis.science/
+Zetesis is an AI‑powered due‑diligence software platform that translates high‑dimensional scientific data into rigorous, referenced analysis for capital decisions across the value chain. It is available via Microsoft Copilot, Claude and a web interface, helping investors evaluate complex science for informed financing.
+
+**Areas:** Science · AI · Due Diligence · Investment · Platform
+
+## Zetesis on APIs.io
+
+Everything profiled for Zetesis is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zetesis-science/](https://apis.io/providers/zetesis-science/)** — or go straight to one of the APIs or properties below.
+
+### APIs (19)
+
+- [Zetesis API](https://apis.io/apis/zetesis-science/zetesis-api/) — Zetesis engine API
+- [Zetesis App API](https://apis.io/apis/zetesis-science/zetesis-science-app-api/) — The App API from Zetesis, for app.
+- [Zetesis Billing API](https://apis.io/apis/zetesis-science/zetesis-science-billing-api/) — The Billing API from Zetesis, for billing.
+- [Zetesis D API](https://apis.io/apis/zetesis-science/zetesis-science-d-api/) — The D API from Zetesis, for d.
+- [Zetesis Docs API](https://apis.io/apis/zetesis-science/zetesis-science-docs-api/) — The Docs API from Zetesis, for docs.
+- [Zetesis Evaluate API](https://apis.io/apis/zetesis-science/zetesis-science-evaluate-api/) — The Evaluate API from Zetesis, for evaluate.
+- [Zetesis Healthz API](https://apis.io/apis/zetesis-science/zetesis-science-healthz-api/) — The Healthz API from Zetesis, for healthz.
+- [Zetesis Jobs API](https://apis.io/apis/zetesis-science/zetesis-science-jobs-api/) — The Jobs API from Zetesis, for jobs.
+- [Zetesis Me API](https://apis.io/apis/zetesis-science/zetesis-science-me-api/) — The Me API from Zetesis, for me.
+- [Zetesis Plans API](https://apis.io/apis/zetesis-science/zetesis-science-plans-api/) — The Plans API from Zetesis, for plans.
+- [Zetesis Privacy API](https://apis.io/apis/zetesis-science/zetesis-science-privacy-api/) — The Privacy API from Zetesis, for privacy.
+- [Zetesis Readyz API](https://apis.io/apis/zetesis-science/zetesis-science-readyz-api/) — The Readyz API from Zetesis, for readyz.
+- [Zetesis Request Access API](https://apis.io/apis/zetesis-science/zetesis-science-request-access-api/) — The Request Access API from Zetesis, for request access.
+- [Zetesis Screen API](https://apis.io/apis/zetesis-science/zetesis-science-screen-api/) — The Screen API from Zetesis, for screen.
+- [Zetesis Signup API](https://apis.io/apis/zetesis-science/zetesis-science-signup-api/) — The Signup API from Zetesis, for signup.
+- [Zetesis Terms API](https://apis.io/apis/zetesis-science/zetesis-science-terms-api/) — The Terms API from Zetesis, for terms.
+- [Zetesis Verify API](https://apis.io/apis/zetesis-science/zetesis-science-verify-api/) — The Verify API from Zetesis, for verify.
+- [Zetesis .well Known API](https://apis.io/apis/zetesis-science/zetesis-science-well-known-api/) — The .well Known API from Zetesis, for .well known.
+- [Zetesis Zetesis Engine API](https://apis.io/apis/zetesis-science/zetesis-science-zetesis-engine-api/) — The Zetesis Engine API from Zetesis, for zetesis engine.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Zetesis Agentic Access](https://apis.io/agentic-access/zetesis-science/zetesis-science-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zetesis Science Context](https://apis.io/jsonld/zetesis-science/zetesis-science-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zetesis API Rules](https://apis.io/rules/zetesis-science/zetesis-science-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zetesis Domain Security](https://apis.io/security/zetesis-science/zetesis-science-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zetesis.science/)
+
+## API Evangelist rating
+
+**Kin Score 28.8** — thin · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 50.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 6.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 46.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zetesis-science/](https://apis.io/providers/zetesis-science/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zetesis: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zetesis-science/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
